@@ -98,4 +98,4 @@ crud_mvc_php/
  
 ## Credits
  
-Database access uses [PHP-MySQLi-Database-Class](https://github.com/ThingEngineer/PHP-MySQLi-Database-Class) (GPL-3.0), included in `app/Libs/DB/`.
+Database access uses [PHP-MySQLi-Database-Class](https://github.com/ThingEngineer/PHP-MySQLi-Database-Class) , included in `app/Libs/DB/`.
