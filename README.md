@@ -7,13 +7,12 @@ A simple CRUD web app built with **plain PHP** and a custom **MVC structure** (n
 - Create, read, update and delete products
 - Custom router with clean URLs (`/products/edit/5`)
 - MVC separation: models, views, controllers
-- Responsive UI with Bootstrap 4
  
 ## Tech Stack
  
 - PHP 7.4+ (with `mysqli`)
 - MySQL / MariaDB
-- Apache with `mod_rewrite` (XAMPP / WAMP / LAMP)
+- Apache with `mod_rewrite` (XAMPP)
 - Bootstrap 4
  
 ## Getting Started
@@ -21,7 +20,6 @@ A simple CRUD web app built with **plain PHP** and a custom **MVC structure** (n
 **1. Clone the project**
  
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
 ```
  
 **2. Create the database**
@@ -96,6 +94,5 @@ crud_mvc_php/
 | `/products/edit/{id}`   | Edit product form       |
 | `/products/delete/{id}` | Delete a product        |
  
-## Credits
  
 Database access uses [PHP-MySQLi-Database-Class](https://github.com/ThingEngineer/PHP-MySQLi-Database-Class) , included in `app/Libs/DB/`.
