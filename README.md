@@ -20,6 +20,7 @@ A simple CRUD web app built with **plain PHP** and a custom **MVC structure** (n
 **1. Clone the project**
  
 ```bash
+git clone https://github.com/Sarah-SWE/PHP-MVC-CRUD-Products-Manager.git
 ```
  
 **2. Create the database**
